@@ -14,10 +14,10 @@
   <text class="title" x="20" y="30">Hylouis233's Contribution Streak</text>
   <text class="subtitle" x="20" y="51">Computed from the GitHub contribution calendar</text>
   <text class="label" x="28" y="92">Current Streak</text>
-  <text class="big" x="28" y="124">79 days</text>
+  <text class="big" x="28" y="124">80 days</text>
   <text class="label" x="186" y="92">Longest Streak</text>
-  <text class="big" x="186" y="124">79 days</text>
+  <text class="big" x="186" y="124">80 days</text>
   <text class="label" x="344" y="92">Contributions</text>
-  <text class="big" x="344" y="124">8,915</text>
-  <text class="muted" x="28" y="158">Window: 2025-11-30 → 2026-11-30 (trailing year)</text>
+  <text class="big" x="344" y="124">8,949</text>
+  <text class="muted" x="28" y="158">Window: 2025-11-30 → 2026-12-01 (trailing year)</text>
 </svg>
